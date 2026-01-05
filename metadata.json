@@ -1,0 +1,8 @@
+
+{
+  "name": "AstroNode: Live Orbital Dashboard",
+  "description": "A high-fidelity mission control dashboard for tracking space stations, commercial modules, and upcoming launches in the New Space era.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
